@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    align-items: center;
+    justify-content: center;
+    display: flex; 
+    height: 100vh;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #C1E0F7;
+}
+
+h1{
+    font-family: 'Bitcount Grid Double', sans-serif;
+}
+
+.bot_pe, .bot_pa, .bot_te{
+    width: 75px;
+    height:75px;
+    flex-direction: row;
+    margin: 20px;
+    border: 2px solid #C1E0F7;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    display: inline-flex;
+    padding: 20px 5px;
+    cursor:default;
+    background-color: #1a1818;
+    color: #b3fdac
+}
+
+.botao_resultado_v, .botao_resultado_p, .botao_resultado_e {
+    width: 100px;
+    height:100px;
+    flex-direction: row;
+    margin-top: 20px;
+    margin-right: 50px;
+    margin-left: 50px;
+    border: 2px solid #C1E0F7; 
+    border-radius:50%; 
+    align-items: center;
+    justify-content: center;
+    display: inline-flex;
+    cursor:default;
+    background-color: #0D0221;
+    color: #f476f4;
+}
+
+button {
+    width: 70px;
+    height: 70px;
+    padding: 20px 15px;
+    margin: 20px;
+    border: none;
+    border-radius: 50%;
+    background-color: #1a1818;
+    color: #b3fdac;
+    align-items: center;
+    justify-content: center;
+}
+
+button:hover {
+    background-color: #453e3e;
+    color: #88f57e;
+    cursor: pointer;
+}
